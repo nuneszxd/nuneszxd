@@ -5,7 +5,7 @@
 ### 👾 Sobre mim
 
 Dev que gosta de **automatizar tudo que dá pra automatizar**, resolver problema com script e deixar rodando em container.
-Quando não está codando, provavelmente está quebrando alguma coisa pra aprender como conserta. 🔧
+Quando não está codando, provavelmente está quebrando alguma coisa pra aprender como conserta 🔧 ou jogando. No pouco tempo livre que sobra, jogo **muito**. 🎮
 
 - ⚡ Backend com **Node.js** e **Python**
 - 🐚 Automação e scripts em **Shell/Bash**
